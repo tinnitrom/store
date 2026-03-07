@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultra Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+<h1>Store</h1>
+
+<div class="header-right">
+
+<input type="text" id="search" placeholder="Search product...">
+
+<select id="categorySelect">
+<option value="all">All categories</option>
+<option value="games">Games</option>
+<option value="skins">Skins</option>
+<option value="music">Music</option>
+<option value="software">Software</option>
+</select>
+
+<div class="cart">
+🛒 <span id="cartCount">0</span>
+</div>
+
+</div>
+
+</header>
+<div class="cart-panel" id="cartPanel">
+
+<h2>Cart</h2>
+
+<div id="cartItems"></div>
+
+<button id="clearCart">Clear cart</button>
+
+</div>
+
+
+<div class="container">
+
+<aside class="sidebar">
+
+<h3>Categories</h3>
+
+<label class="checkbox">
+<input type="checkbox" value="games" checked>
+<span></span>
+Games
+</label>
+
+<label class="checkbox">
+<input type="checkbox" value="skins" checked>
+<span></span>
+Skins
+</label>
+
+<label class="checkbox">
+<input type="checkbox" value="music" checked>
+<span></span>
+Music
+</label>
+
+<label class="checkbox">
+<input type="checkbox" value="software" checked>
+<span></span>
+Software
+</label>
+
+</aside>
+
+
+<main class="store">
+
+<div class="products">
+
+<div class="card" data-category="games" data-name="the witcher 3: wild hunt" data-id="1">
+<a href="product.html?id=1">
+<div class="image"></div>
+<div class="title">The Witcher 3: Wild Hunt</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="skins" data-name="dragon armor skin" data-id="2">
+<a href="product.html?id=2">
+<div class="image"></div>
+<div class="title">Dragon Armor Skin</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="music" data-name="lofi beats collection" data-id="3">
+<a href="product.html?id=3">
+<div class="image"></div>
+<div class="title">Lofi Beats Collection</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="software" data-name="pro editor studio" data-id="4">
+<a href="product.html?id=4">
+<div class="image"></div>
+<div class="title">Pro Editor Studio</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="games" data-name="cyberpunk 2077" data-id="5">
+<a href="product.html?id=5">
+<div class="image"></div>
+<div class="title">Cyberpunk 2077</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="games" data-name="dayz" data-id="6">
+<a href="product.html?id=6">
+<div class="image"></div>
+<div class="title">DayZ</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="games" data-name="team fortress 2" data-id="7">
+<a href="product.html?id=7">
+<div class="image"></div>
+<div class="title">Team Fortress 2</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="games" data-name="no man's sky" data-id="8">
+<a href="product.html?id=8">
+<div class="image"></div>
+<div class="title">No Man's Sky</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="games" data-name="valheim" data-id="9">
+<a href="product.html?id=9">
+<div class="image"></div>
+<div class="title">Valheim</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="games" data-name="forza horizon 5" data-id="10">
+<a href="product.html?id=10">
+<div class="image"></div>
+<div class="title">Forza Horizon 5</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="games" data-name="stardew valley" data-id="11">
+<a href="product.html?id=11">
+<div class="image"></div>
+<div class="title">Stardew Valley</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="games" data-name="dota 2" data-id="12">
+<a href="product.html?id=12">
+<div class="image"></div>
+<div class="title">Dota 2</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="games" data-name="dark souls iii" data-id="13">
+<a href="product.html?id=13">
+<div class="image"></div>
+<div class="title">Dark Souls III</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="music" data-name="synthwave music pack" data-id="14">
+<a href="product.html?id=14">
+<div class="image"></div>
+<div class="title">Synthwave Music Pack</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+<div class="card" data-category="software" data-name="photo editor pro" data-id="15">
+<a href="product.html?id=15">
+<div class="image"></div>
+<div class="title">Photo Editor Pro</div>
+</a>
+<button class="add">Add to cart</button>
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

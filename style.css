@@ -1,0 +1,299 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:radial-gradient(circle,#1b0044,#000);
+color:white;
+}
+
+/* HEADER */
+
+.header{
+height:60px;
+background:rgba(0,0,0,0.7);
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 20px;
+backdrop-filter:blur(10px);
+}
+
+.header-right{
+display:flex;
+gap:15px;
+align-items:center;
+}
+
+/* SEARCH */
+
+#search{
+padding:6px 10px;
+border-radius:8px;
+border:none;
+}
+
+/* SELECT */
+
+select{
+padding:6px;
+border-radius:8px;
+}
+
+/* CART */
+
+.cart{
+background:#7a5cff;
+padding:6px 12px;
+border-radius:20px;
+}
+
+/* LAYOUT */
+
+.container{
+display:flex;
+height:calc(100vh - 60px);
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:220px;
+background:rgba(0,0,0,0.6);
+padding:20px;
+}
+
+/* CUSTOM CHECKBOX */
+
+.checkbox{
+display:flex;
+align-items:center;
+gap:8px;
+margin-bottom:10px;
+cursor:pointer;
+}
+
+.checkbox input{
+display:none;
+}
+
+.checkbox span{
+width:16px;
+height:16px;
+border:2px solid #7a5cff;
+border-radius:4px;
+display:inline-block;
+}
+
+.checkbox input:checked + span{
+background:#7a5cff;
+}
+
+/* STORE */
+
+.store{
+flex:1;
+padding:20px;
+}
+
+/* PRODUCTS */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(140px,1fr));
+gap:20px;
+grid-auto-flow:dense;
+}
+
+/* CARD */
+
+.card{
+background:rgba(255,255,255,0.05);
+border-radius:16px;
+padding:10px;
+text-align:center;
+transition:0.4s;
+opacity:1;
+transform:scale(1);
+}
+
+.card.hide{
+opacity:0;
+transform:scale(0.6);
+pointer-events:none;
+display:none;
+}
+
+/* IMAGE */
+
+.image{
+height:100px;
+background:linear-gradient(135deg,#888,#444);
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:10px;
+margin-bottom:8px;
+}
+
+/* BUTTON */
+
+button{
+width:100%;
+padding:6px;
+border:none;
+border-radius:8px;
+background:linear-gradient(45deg,#7a5cff,#00f2ff);
+cursor:pointer;
+}
+
+button:active{
+transform:scale(0.9);
+}
+/* CART PANEL */
+
+.cart{
+cursor:pointer;
+}
+
+.cart-panel{
+
+position:fixed;
+right:-400px;
+top:0;
+
+width:320px;
+height:100vh;
+
+background:#111;
+padding:20px;
+
+transition:0.4s;
+z-index:1000;
+
+box-shadow:-10px 0 30px rgba(0,0,0,0.5);
+
+}
+
+.cart-panel.open{
+right:0;
+}
+
+.cart-item{
+
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+
+background:#222;
+padding:8px;
+border-radius:8px;
+
+}
+
+.remove{
+background:#ff4444;
+border:none;
+padding:4px 8px;
+border-radius:6px;
+cursor:pointer;
+}
+.title{
+margin:6px 0 10px;
+
+font-size:16px;
+font-weight:700;
+letter-spacing:0.5px;
+
+background:linear-gradient(45deg,#7a5cff,#00f2ff);
+-webkit-background-clip:text;
+background-clip:text;
+text-decoration: none;
+color:transparent;
+
+text-shadow:0 0 10px rgba(122,92,255,0.4);
+
+transition:0.3s;
+}
+
+/* эффект при наведении на карточку */
+
+.card:hover .title{
+letter-spacing:1px;
+transform:translateY(-2px);
+text-shadow:0 0 15px rgba(0,242,255,0.8);
+}
+.card a{
+text-decoration: none;
+color: inherit;
+}
+/* PRODUCT IMAGES */
+
+.card[data-id="1"] .image{
+background:url("https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg") center/cover;
+}
+
+.card[data-id="2"] .image{
+background:url("https://images.unsplash.com/photo-1606112219348-204d7d8b94ee") center/cover;
+}
+
+.card[data-id="3"] .image{
+background:url("https://images.unsplash.com/photo-1511379938547-c1f69419868d") center/cover;
+}
+
+.card[data-id="4"] .image{
+background:url("https://images.unsplash.com/photo-1518770660439-4636190af475") center/cover;
+}
+
+.card[data-id="5"] .image{
+background:url("https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg") center/cover;
+}
+
+.card[data-id="6"] .image{
+background:url("https://cdn.cloudflare.steamstatic.com/steam/apps/221100/header.jpg") center/cover;
+}
+
+.card[data-id="7"] .image{
+background:url("https://cdn.cloudflare.steamstatic.com/steam/apps/440/header.jpg") center/cover;
+}
+
+.card[data-id="8"] .image{
+background:url("https://cdn.cloudflare.steamstatic.com/steam/apps/275850/header.jpg") center/cover;
+}
+
+.card[data-id="9"] .image{
+background:url("https://cdn.cloudflare.steamstatic.com/steam/apps/892970/header.jpg") center/cover;
+}
+
+.card[data-id="10"] .image{
+background:url("https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/header.jpg") center/cover;
+}
+
+.card[data-id="11"] .image{
+background:url("https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg") center/cover;
+}
+
+.card[data-id="12"] .image{
+background:url("https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg") center/cover;
+}
+
+.card[data-id="13"] .image{
+background:url("https://cdn.cloudflare.steamstatic.com/steam/apps/374320/header.jpg") center/cover;
+}
+
+.card[data-id="14"] .image{
+background:url("https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f") center/cover;
+}
+
+.card[data-id="15"] .image{
+background:url("https://images.unsplash.com/photo-1542744173-8e7e53415bb0") center/cover;
+}
+.product-image img{
+width:100%;
+max-width:500px;
+border-radius:12px;
+margin:20px 0;
+}

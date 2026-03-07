@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>Product</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.product-page{
+display:flex;
+gap:40px;
+padding:40px;
+}
+
+.product-image{
+width:300px;
+height:300px;
+background:#444;
+border-radius:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:24px;
+}
+
+.product-info{
+max-width:500px;
+}
+
+.product-info h1{
+margin-bottom:10px;
+}
+
+.price{
+font-size:22px;
+margin:10px 0;
+color:#7a5cff;
+}
+.back-btn{
+
+display:inline-block;
+
+margin-left:20px;
+
+padding:6px 14px;
+
+border-radius:20px;
+
+background:linear-gradient(45deg,#7a5cff,#00f2ff);
+
+color:black;
+
+text-decoration:none;
+
+font-weight:bold;
+
+transition:0.2s;
+
+}
+
+.back-btn:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 10px #7a5cff;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+<h1>Store</h1>
+<a href="index.html" class="back-btn">← Back to store</a>
+</header>
+
+<div class="product-page">
+
+<div class="product-image">
+<img id="productImage">
+</div>
+
+<div class="product-info">
+
+<h1 id="productName"></h1>
+
+<p id="productDescription"></p>
+
+<div class="price" id="productPrice"></div>
+
+<button id="addToCart" class="add">Add to cart</button>
+
+</div>
+
+</div>
+
+<script src="product.js"></script>
+
+</body>
+</html>
